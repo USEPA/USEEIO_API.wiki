@@ -15,6 +15,8 @@ application in the following way:
 app -data data -static static -port 5000
 ```
 
+To stop the server on Windows, using a CTRL+C command.
+
 ## Deploying the Go version to a Cloud Foundry instance (like cloud.gov)
 The go version can be deployed in a [Cloud Foundry](https://cloudfoundry.org/)
 instance using the [binary build pack](https://docs.cloudfoundry.org/buildpacks/binary/index.html).
