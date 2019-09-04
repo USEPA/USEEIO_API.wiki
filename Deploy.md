@@ -1,4 +1,4 @@
-## Deploy the Go version locally
+## Deploying the Go version locally
 
 Once built, you can deploy the run the Go application is just a single executable file. The folder with the
 data files, the server port, and the location of the static files (HTML,
@@ -14,6 +14,8 @@ application in the following way:
 ```
 app -data data -static static -port 5000
 ```
+
+To stop the server on Windows, using a CTRL+C command.
 
 ## Deploying the Go version to a Cloud Foundry instance (like cloud.gov)
 The go version can be deployed in a [Cloud Foundry](https://cloudfoundry.org/)
@@ -37,3 +39,47 @@ cd cfdist
 cf login -a api.run.pivotal.io   # login
 # deploy the application as binary package:
 cf push -b https://github.com/cloudfoundry/binary-buildpack.git
+```
+
+## Deploying the Go version as a Docker image
+
+The repository contains a simple `Dockerfile` which can be used to build a Docker image:
+
+```Dockerfile
+FROM scratch
+
+COPY useeio_api /opt/useeio_api
+WORKDIR /opt/useeio_api
+
+EXPOSE 8080
+
+CMD [ "./app", "-port", "8080"]
+```
+
+It expects that the API binary of the Go version is saved in a file `app` that is located in a folder `useeio_api` next to the folders `data` and `static` that contain the API data and the static pages that should be hosted together with the API:
+
+```
+- useeio_api/
+  +-- data/
+  +-- static/
+  - app
+- Dockerfile
+```
+
+In this folder, you can then run the `docker build` command to build the image, e.g.:
+
+```bash
+docker build -t useeio_api .
+```
+
+This will store the image under `useeio_api` and you should be able to run it via the following command (`-p 8080:8080` maps the port `8080` of the docker container to the port `8080` of the host system):
+
+```bash
+docker run -p 8080:8080 useeio_api
+```
+
+To export the image as tar file, run
+
+```bash
+docker save -o export.file.name.tar
+```
