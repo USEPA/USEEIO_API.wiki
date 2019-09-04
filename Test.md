@@ -1,0 +1,30 @@
+## Testing
+
+The [test suite](https://github.com/USEPA/USEEIO_API/tree/master/python/tests) consists of Python pass/fail unit tests.
+ The tests work on any version of the USEEIO (Go or Python) that is running locally or remotely. 
+
+To test a new instance of the API, [build](Build.md) or [deploy](Deploy.md) locally or on a remote server.
+ 
+To test a running remote instance, you can run the tests directly on that instance.
+
+### Testing in Pycharm
+In [Pycharm](), mark the 'python' directory as 'Sources root'. Make sure API is running.
+
+By default, the tests run on the localhost on port 8080. 
+To run the tests with a remote server, edit the run configuration for the 'tests' folder and create an environmental variable
+ `USEEIO_API` and set it to URL of the base api of the remote server, (e.g. `http://someurl.org/api`). 
+ If the remote URL requires an API key, this should also be set as an environmental variable. For example:
+ 
+```
+USEEIO_API='http://someurl.org/api'
+USEEIO_API_KEY='somekey'
+```
+
+
+
+
+
+
+
+
+ 
