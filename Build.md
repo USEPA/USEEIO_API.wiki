@@ -1,8 +1,29 @@
-## Build the models first
+## Export the model files and create the models.csv metadata file first
 
 To build the USEEIO API from source, you must have generated data for the USEEIO models to be provided
-in the specified [format](./doc/data_format.md). This may be performed using the [IO Model Builder
+in the specified [format](./doc/data_format.md). This should be performed using the [IO Model Builder
 matio module](https://github.com/USEPA/IO-Model-Builder/blob/master/iomb/matio.py).
+Assume 'eeio_model' is already created like in the [IO-Model-Builder example](https://github.com/USEPA/IO-Model-Builder/blob/master/example/example.ipynb)
+
+```
+import iomb.matio
+model_export = matio.Export(eeio_model)
+#Assume the data_dir is the same 'data' directory for USEEIO API model data
+#exportDQImatrices is a parameter than specifies whether the data quality
+#matrices should be exported
+model_export.to_dir(data_dir,exportDQImatrices=True)
+```
+This will export all the data files needed for the USEEIO API _except_:
+1. [demands.csv](https://github.com/USEPA/USEEIO_API/blob/master/doc/data_format.md#demandscsv) and demand json files
+2. [models.csv](https://github.com/USEPA/USEEIO_API/blob/master/doc/data_format.md#modelscsv)
+
+The demand files can be created using a csv file in the [standard iomb demand format](https://github.com/USEPA/IO-Model-Builder/blob/master/doc/data_format.md#demand-vectors)
+and the [prepare_demands.py](https://github.com/USEPA/IO-Model-Builder/blob/master/scripts/prepare_demands.py)
+script.
+
+The models.csv file must be created manually to define the models to be included.
+
+
 
 ### Dependencies
 1. [IO Model Builder](https://github.com/USEPA/IO-Model-Builder/)
