@@ -7,6 +7,17 @@ To test a new instance of the API, [build](Build.md) or [deploy](Deploy.md) loca
  
 To test a running remote instance, you can run the tests directly on that instance.
 
+## Dependencies
+1. Python 3.
+2. numpy >= 1.17 
+3. requests >= 2.20
+
+Once python is installed and pip is available from the command line, the latter two requirements can be installed like
+```
+>pip install numpy
+>pip install requests
+```
+
 ### Testing in Pycharm
 In [Pycharm](), mark the 'python' directory as 'Sources root'. Make sure API is running.
 
