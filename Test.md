@@ -20,6 +20,10 @@ USEEIO_API='http://someurl.org/api'
 USEEIO_API_KEY='somekey'
 ```
 
+#### Dependencies
+1. [PyCharm](https://www.jetbrains.com/pycharm/)
+
+
 
 
 
