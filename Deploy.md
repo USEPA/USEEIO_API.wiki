@@ -17,11 +17,26 @@ app -data data -static static -port 5000
 
 To stop the server on Windows, using a CTRL+C command.
 
+## Deploying the Python version locally
+
+###From the Windows command line
+On Windows, open a command line, browse to the python directory and type:
+```buildoutcfg
+>python -m useeioapi -data path\to\data\files -static ..\build\static -port 8080
+```
+To stop the server on Windows, using a CTRL+C command.
+
+###From Pycharm
+Mark the `python` directory as sources root.
+
+Run `__main__.py` under `python/useeioapi`
+This will by default run the server on port 8080 with data files from `build\data` folder 
+
 ## Deploying the Go version to a Cloud Foundry instance (like cloud.gov)
 The go version can be deployed in a [Cloud Foundry](https://cloudfoundry.org/)
 instance using the [binary build pack](https://docs.cloudfoundry.org/buildpacks/binary/index.html).
-The script `apidoc/cfdist.bat` compiles the back-end for Linux and packages all the
-resources into the folder `apidoc/cfdist` that can be then deployed using the
+The script `cfdist.bat` compiles the back-end for Linux and packages all the
+resources into the folder `cfdist` that can be then deployed using the
 [Cloud Foundry Command Line Interface](https://docs.cloudfoundry.org/cf-cli/).
 
 The `cfdist.bat` script expects that the `build` folder exists and that
@@ -32,7 +47,6 @@ then be able to run the script. You probably need to change the meta-data in the
 workflow should look like this:
 
 ```bash
-cd apidoc
 cfdist.bat
 cd cfdist
 # change meta-data in manifest.yaml
