@@ -19,18 +19,34 @@ To stop the server on Windows, using a CTRL+C command.
 
 ## Deploying the Python version locally
 
-###From the Windows command line
+### From the Windows command line
 On Windows, open a command line, browse to the python directory and type:
 ```buildoutcfg
 >python -m useeioapi -data path\to\data\files -static ..\build\static -port 8080
 ```
 To stop the server on Windows, using a CTRL+C command.
 
-###From Pycharm
+### From Pycharm
 Mark the `python` directory as sources root.
 
 Run `__main__.py` under `python/useeioapi`
 This will by default run the server on port 8080 with data files from `build\data` folder 
+
+To stop the server, hit the 'Stop' button.
+
+### Dependencies
+1. Python 3x
+2. numpy >= 1.17 
+3. requests >= 2.20
+4. flask >= 1.1
+Once python is installed and pip is available from the command line, the other requirements can be installed like:
+```
+>pip install numpy
+>pip install requests
+>pip install flask
+```
+
+At this time, the Python version has only been tested with local deployment, and does not include hosting the documentation.
 
 ## Deploying the Go version to a Cloud Foundry instance (like cloud.gov)
 The go version can be deployed in a [Cloud Foundry](https://cloudfoundry.org/)
