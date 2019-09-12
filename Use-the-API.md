@@ -3,8 +3,10 @@ The public-facing API documentation is currently hosted at
 
 The base API endpoint is at https://api.edap-cluster.com/useeio/api but requires a registered API key to use it.
 
+The API requires no special hardware or software to access and use.
+
 ## Register for an API Key
-To register, please email the [contact](People#Contact) person and provide your:
+To register for a key, please email the [contact](People#Contact) person and provide your:
 1. Name and Affiliation
 
 2. Email
@@ -44,7 +46,8 @@ The [example Jupyter notebook](https://github.com/USEPA/USEEIO_API/blob/master/e
  provides a full set of queries to all API endpoints and is a recommended place to see
  examples of use of the API.
 
-There are also free API inspectors that can be useful to make requests of the API and get formatted data back, like the [Swagger Inspector](https://inspector.swagger.io/).
+There are also free API inspectors that can be useful to make requests of the API and get formatted data back,
+ like the [Swagger Inspector](https://inspector.swagger.io/).
 
 
 
