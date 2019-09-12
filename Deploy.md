@@ -34,7 +34,7 @@ This will by default run the server on port 8080 with data files from `build\dat
 
 To stop the server, hit the 'Stop' button.
 
-### Dependencies
+### Prerequisites
 1. Python 3x
 2. numpy >= 1.17 
 3. requests >= 2.20

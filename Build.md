@@ -23,10 +23,9 @@ script.
 
 The models.csv file must be created manually to define the models to be included.
 
-
-
-### Dependencies
-1. [IO Model Builder](https://github.com/USEPA/IO-Model-Builder/)
+### Prerequisites
+1. Python 3x
+2. [IO Model Builder](https://github.com/USEPA/IO-Model-Builder/)
 
 ## Build the API documentation
 
@@ -41,7 +40,7 @@ HTML page (with CSS and JavaScript) from this specification. So if you have
 [npm](https://www.npmjs.com/get-npm) and [Gulp](https://gulpjs.com/) installed, you can switch to the `apidoc`
 folder, install the respective node modules with npm, and finally run the build using gulp:
 
-### Dependencies
+### Prerequisites
 1. [npm >= 3.10](https://www.npmjs.com/get-npm)
 2. [Gulp >= 3.9](https://gulpjs.com/)
 3. [Gulp CLI >= 1.3]()
@@ -65,7 +64,7 @@ This will build both Windows x64 (app.exe) and Linux x64 (app) versions and put 
 
 The model data then need to be put into a `data` folder inside the `build` folder.
  
-### Dependencies
+### Prerequisites
 1. Windows x64
 2. [Go >= 1.9](https://golang.org/doc/install)
 
@@ -78,7 +77,7 @@ The model data then need to be put into a `data` folder inside the `build` folde
 Building and deploying the Python version to localhost are done simulataenously. See [Deploying the Python version locally](Deploy.md#Deploying the Python version locally).
 
 
-### Dependencies
+### Prerequisites
 1. Python 3x
 2. numpy >= 1.17 
 3. requests >= 2.20
