@@ -1,3 +1,6 @@
+## Verification & Validation Testing Instructions
+Please refer to the User Manual (UM) and LMMD  [Software Verification & Validation (V&V)](https://qatrack.epa.gov/media/sop_tab/1396/G-LMMD-SOP-1396-0_Software_V_V_signed.pdf) SOP for more information.
+
 ## Testing
 
 The [test suite](https://github.com/USEPA/USEEIO_API/tree/master/python/tests) consists of Python pass/fail unit tests.
@@ -7,9 +10,11 @@ To test a new instance of the API, [build](Build.md) or [deploy](Deploy.md) loca
  
 To test a running remote instance, you can run the tests directly on that instance.
 
-## Prerequisites
+### Prerequisites
 1. Python 3
-2. numpy >= 1.17 
+
+2. numpy >= 1.17
+
 3. requests >= 2.20
 
 Once python is installed and pip is available from the command line, the latter two requirements can be installed like

@@ -1,3 +1,7 @@
+## Local Installation for software programmers
+## Please refer to the User Manual (UM) and LMMD
+ [Software Configuration Management (SCM)](https://qatrack.epa.gov/media/sop_tab/1399/G-LMMD-SOP-1399-0_SCM_signed.pdf) SOP for more information.
+
 ## Export the model files and create the models.csv metadata file first
 
 To build the USEEIO API from source, you must have generated data for the USEEIO models to be provided
