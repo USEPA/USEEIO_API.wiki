@@ -1,6 +1,5 @@
 ## Local Installation for software programmers
-## Please refer to the User Manual (UM) and LMMD
- [Software Configuration Management (SCM)](https://qatrack.epa.gov/media/sop_tab/1399/G-LMMD-SOP-1399-0_SCM_signed.pdf)[Interal EPA link only]
+Please refer to the User Manual (UM) and LMMD [Software Configuration Management (SCM)](https://qatrack.epa.gov/media/sop_tab/1399/G-LMMD-SOP-1399-0_SCM_signed.pdf)[Interal EPA link only]
   SOP for more information.
 
 ## Export the model files and create the models.csv metadata file first
