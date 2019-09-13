@@ -1,7 +1,7 @@
 ***
 ![us epa](https://www.epa.gov/sites/production/files/2013-06/epa_seal_verysmall_trim.gif)
 ***
-
+## USEEIO API Wiki
 The US EPA created the USEEIO API and publishes USEEIO family models on a public-facing endpoint.
 If you wish to access the USEEIO models using the API, see [Using the USEEIO API](Use-the-API).
 
