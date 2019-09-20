@@ -4,6 +4,7 @@ Once built, you can deploy the run the Go application is just a single executabl
 data files, the server port, and the location of the static files (HTML,
 JavaScript, CSS) of the application can be specified via command line arguments:
 
+### From the Windows command line
 On Windows, open a command line, browse to the `build` directory and type:
 ```
 app -data <folder with data files> -static <folder with static files> -port <server port>
@@ -15,16 +16,18 @@ application in the following way:
 app -data data -static static -port 5000
 ```
 
-To stop the server on Windows, using a CTRL+C command.
+To stop the server on Windows, use `CTRL+C`.
 
 ## Deploying the Python version locally
 
 ### From the Windows command line
 On Windows, open a command line, browse to the python directory and type:
+
 ```buildoutcfg
 >python -m useeioapi -data path\to\data\files -static ..\build\static -port 8080
 ```
-To stop the server on Windows, using a CTRL+C command.
+
+To stop the server on Windows, use `CTRL+C`.
 
 ### From Pycharm
 Mark the `python` directory as sources root.
