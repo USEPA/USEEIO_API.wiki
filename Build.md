@@ -12,11 +12,11 @@ Assume 'eeio_model' is already created like in the [IO-Model-Builder example](ht
 
 ```
 import iomb.matio
-model_export = matio.Export(eeio_model)
+model_matrices = matio.Matrices(eeio_model)
 #Assume the data_dir is the same 'data' directory for USEEIO API model data
 #exportDQImatrices is a parameter than specifies whether the data quality
 #matrices should be exported
-model_export.to_dir(data_dir,exportDQImatrices=True)
+model_matrices.export_for_api(data_dir,exportDQImatrices=True)
 ```
 This will export all the data files needed for the USEEIO API _except_:
 1. [demands.csv](https://github.com/USEPA/USEEIO_API/blob/master/doc/data_format.md#demandscsv) and demand json files
@@ -30,7 +30,7 @@ The models.csv file must be created manually to define the models to be included
 
 ### Prerequisites
 1. Python 3x
-2. [IO Model Builder](https://github.com/USEPA/IO-Model-Builder/)
+2. [IO Model Builder] >= v1.2(https://github.com/USEPA/IO-Model-Builder/)
 
 ## Build the API documentation
 
