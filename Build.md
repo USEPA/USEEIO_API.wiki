@@ -1,4 +1,5 @@
-## Local Installation for software programmers
+# Local Installation for software programmers
+
 Please refer to the User Manual (UM) and LMMD
 [Software Configuration Management (SCM)](https://qatrack.epa.gov/media/sop_tab/1399/G-LMMD-SOP-1399-0_SCM_signed.pdf)[Internal EPA link only]
   SOP for more information.
@@ -18,7 +19,9 @@ model_matrices = matio.Matrices(eeio_model)
 #matrices should be exported
 model_matrices.export_for_api(data_dir,exportDQImatrices=True)
 ```
+
 This will export all the data files needed for the USEEIO API _except_:
+
 1. [demands.csv](https://github.com/USEPA/USEEIO_API/blob/master/doc/data_format.md#demandscsv) and demand json files
 2. [models.csv](https://github.com/USEPA/USEEIO_API/blob/master/doc/data_format.md#modelscsv)
 
@@ -29,8 +32,9 @@ script.
 The models.csv file must be created manually to define the models to be included.
 
 ### Prerequisites
+
 1. Python 3x
-2. [IO Model Builder] >= v1.2(https://github.com/USEPA/IO-Model-Builder/)
+2. [IO Model Builder] >= v1.2(<https://github.com/USEPA/IO-Model-Builder/)>
 
 ## Build the API documentation
 
@@ -46,12 +50,15 @@ HTML page (with CSS and JavaScript) from this specification. So if you have
 folder, install the respective node modules with npm, and finally run the build using gulp:
 
 ### Prerequisites
+
 1. [npm >= 3.10](https://www.npmjs.com/get-npm)
 2. [Gulp >= 3.9](https://gulpjs.com/)
-3. [Gulp CLI >= 1.3]()
+3. [Gulp CLI >= 1.3](https://chocolatey.org/packages/gulp-cli/1.3.0)
 
 ### Build API docs from the Windows command line
+
 Starting from the root project folder (useeio_api):
+
 ```
 ...useeio_api>cd apidoc
 ...useeio_api\apidoc>npm install
@@ -61,6 +68,7 @@ Starting from the root project folder (useeio_api):
 The API documentation files are then created in the `apidoc/build` folder.
 
 ## Build the Go version of USEEIO_API
+
 You need to have the Go compiler installed in order to build the Go version USEEIO API.
 
 From within the go directory, On Windows, you simply run the `make.bat` file from the command line.
@@ -68,30 +76,32 @@ This will build both Windows x64 (app.exe) and Linux x64 (app) versions and put 
 `build` folder in the main directory.
 
 The model data then need to be put into a `data` folder inside the `build` folder.
- 
+
 ### Prerequisites
+
 1. Windows x64
 2. [Go >= 1.9](https://golang.org/doc/install)
 
 ### Build Go version from the Windows command line
+
 ```
 ...useeio_api\go>make.bat
 ```
 
 ### Build the Python version of USEEIO_API
+
 Building and deploying the Python version to localhost are done simulataenously. See [Deploying the Python version locally](Deploy.md#Deploying the Python version locally).
 
-
 ### Prerequisites
+
 1. Python 3x
-2. numpy >= 1.17 
+2. numpy >= 1.17
 3. requests >= 2.20
 4. flask >= 1.1
 Once python is installed and pip is available from the command line, the other requirements can be installed like:
+
 ```
 >pip install numpy
 >pip install requests
 >pip install flask
 ```
-
-

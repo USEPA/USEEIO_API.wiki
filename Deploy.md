@@ -1,14 +1,17 @@
-## Deploying the Go version locally
+# Deploying the Go version locally
 
 Once built, you can deploy the run the Go application is just a single executable file. The folder with the
 data files, the server port, and the location of the static files (HTML,
 JavaScript, CSS) of the application can be specified via command line arguments:
 
-### From the Windows command line
+## From the Windows command line
+
 On Windows, open a command line, browse to the `build` directory and type:
+
 ```
 app -data <folder with data files> -static <folder with static files> -port <server port>
 ```
+
 All arguments are optional and the defaults are the same like starting the
 application in the following way:
 
@@ -21,6 +24,7 @@ To stop the server on Windows, use `CTRL+C`.
 ## Deploying the Python version locally
 
 ### From the Windows command line
+
 On Windows, open a command line, browse to the python directory and type:
 
 ```buildoutcfg
@@ -30,19 +34,22 @@ On Windows, open a command line, browse to the python directory and type:
 To stop the server on Windows, use `CTRL+C`.
 
 ### From Pycharm
+
 Mark the `python` directory as sources root.
 
 Run `__main__.py` under `python/useeioapi`
-This will by default run the server on port 8080 with data files from `build\data` folder 
+This will by default run the server on port 8080 with data files from `build\data` folder
 
 To stop the server, hit the 'Stop' button.
 
 ### Prerequisites
+
 1. Python 3x
-2. numpy >= 1.17 
+2. numpy >= 1.17
 3. requests >= 2.20
 4. flask >= 1.1
 Once python is installed and pip is available from the command line, the other requirements can be installed like:
+
 ```
 >pip install numpy
 >pip install requests
@@ -52,6 +59,7 @@ Once python is installed and pip is available from the command line, the other r
 At this time, the Python version has only been tested with local deployment, and does not include hosting the documentation.
 
 ## Deploying the Go version to a Cloud Foundry instance (like cloud.gov)
+
 The go version can be deployed in a [Cloud Foundry](https://cloudfoundry.org/)
 instance using the [binary build pack](https://docs.cloudfoundry.org/buildpacks/binary/index.html).
 The script `cfdist.bat` compiles the back-end for Linux and packages all the
