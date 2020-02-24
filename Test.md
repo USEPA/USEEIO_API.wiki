@@ -21,6 +21,7 @@ To test a running remote instance, you can run the tests directly on that instan
 3. requests >= 2.20
 
 Once python is installed and pip is available from the command line, the latter two requirements can be installed like
+
 ```
 >pip install numpy
 >pip install requests
@@ -40,6 +41,7 @@ USEEIO_API='http://someurl.org/api'
 USEEIO_API_KEY='somekey'
 ```
 
-#### Prerequisites
+#### IDE's
 
 1. [PyCharm](https://www.jetbrains.com/pycharm/)
+2. [Visual Studio Code](https://code.visualstudio.com/Download)

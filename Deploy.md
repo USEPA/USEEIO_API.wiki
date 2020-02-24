@@ -23,7 +23,7 @@ To stop the server on Windows, use `CTRL+C`.
 
 ## Deploying the Python version locally
 
-### From the Windows command line
+### From Windows command line
 
 On Windows, open a command line, browse to the python directory and type:
 
